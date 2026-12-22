@@ -1,0 +1,21 @@
+{
+  "workflow": "Answering customer questions from internal docs, support team (synthetic)",
+  "metric": "hours spent searching and drafting, per person per week",
+  "pass_line_pct": 15,
+  "skip_ramp_weeks": 2,
+  "annual_cost": {
+    "seats": 60000,
+    "usage": 18000,
+    "build_and_run": 25000
+  },
+  "hours_destination": {
+    "named_work": 0.45,
+    "queue_or_review": 0.25,
+    "more_of_the_same": 0.15,
+    "personal": 0.15
+  },
+  "checker": "second_source",
+  "measured_by": "own_team",
+  "money_checked": true,
+  "decision": ""
+}
